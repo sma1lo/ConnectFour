@@ -111,17 +111,17 @@ public class MiniMax {
             }
         }
 
-        int botThrees  = board.countWindows(botState, 3);
-        int botTwos    = board.countWindows(botState, 2);
+        int botThrees = board.countWindows(botState, 3);
+        int botTwos = board.countWindows(botState, 2);
 
         int playerThrees = board.countWindows(playerState, 3);
-        int playerTwos   = board.countWindows(playerState, 2);
+        int playerTwos = board.countWindows(playerState, 2);
 
         score += botThrees * 100;
-        score += botTwos   * 10;
+        score += botTwos * 10;
 
         score -= playerThrees * 100;
-        score -= playerTwos   * 10;
+        score -= playerTwos * 10;
 
         return score;
     }
