@@ -1,7 +1,7 @@
 # Connect Four
 
 A desktop Connect Four game built in Java Swing, featuring an AI opponent powered by the **[MiniMax](https://en.wikipedia.org/wiki/Minimax)** algorithm with **[Alpha-Beta pruning](https://en.wikipedia.org/wiki/Alpha–beta_pruning)**.
-Originally designed as a game against an AI bot, this project can also be used as a smart assistant to help strategize and win matches against other players.
+Can also be used as a move-suggester during external matches.
 
 <p align="center">
   <img src="assets/preview.gif" alt="Connect Four Preview" width="35%">
