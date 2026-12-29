@@ -7,14 +7,10 @@ Can also be used as a move-suggester during external matches.
   <img src="assets/preview.gif" alt="Connect Four Preview" width="35%">
 </p>
 
----
-
 ## Features
 
 - **AI Engine:** Minimax search (depth 9) optimized with Alpha-Beta pruning.
 - **Turn Order:** Configurable first move for either the player or the AI.
-
----
 
 ## Build & Run
 
