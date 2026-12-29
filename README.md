@@ -10,39 +10,16 @@ Can also be used as a move-suggester during external matches.
 ---
 
 ## Features
-- Interactive graphical user interface built with Java Swing.
-- Intelligent AI opponent using the MiniMax algorithm (Depth 9) with Alpha-Beta pruning.
-- Flexible configuration to let either the player or the bot go first.
+
+- **AI Engine:** Minimax search (depth 9) optimized with Alpha-Beta pruning.
+- **Turn Order:** Configurable first move for either the player or the AI.
 
 ---
 
-> [!NOTE]
-> The application can be run locally alongside any online or physical game to calculate the optimal moves as a helper bot.
+## Build & Run
 
----
-
-## Requirements
-- Java Development Kit (JDK) 8 or higher.
-- Compatible Java compiler or IDE (IntelliJ IDEA, Eclipse, NetBeans).
-
-## Installation & Run
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/sma1lo/ConnectFour.git && cd ConnectFour
-   ```
-
-2. **Build the executable JAR file:**
-   **Linux / macOS:** 
-    ```bash
-    chmod +x gradlew && ./gradlew build
-    ```
-   **Windows:** 
-    ```bash
-    .\gradlew.bat build
-   ```
-
-3. **Run the simulation:**
-   ```bash
-   java -jar build/libs/ConnectFour-1.0-SNAPSHOT.jar
-   ```
+```bash
+git clone https://github.com/sma1lo/ConnectFour && cd ConnectFour
+./gradlew build
+java -jar build/libs/ConnectFour-1.0-SNAPSHOT.jar
+```
